@@ -44,7 +44,7 @@ LightGBM achieved better overall balance, while the deep learning model achieved
 
 ## Model Interpretation
 
-SHAP values were used to interpret the final model. The interpretation showed that municipality risk, hotspot rates, safety equipment, vehicle category, age group, and collision type were among the most influential features.
+SHAP values were used to interpret the final model. The interpretation showed that municipality risk, hotspot rates, vehicle category, age group, and collision type were among the most influential features.
 
 ## Limitations
 
